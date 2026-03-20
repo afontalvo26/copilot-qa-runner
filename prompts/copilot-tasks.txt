@@ -1,0 +1,15 @@
+# ============================================
+# COPILOT AUTO-LOOP - Archivo de tareas
+# ============================================
+# Cada línea es un prompt que se enviará al chat de Copilot.
+# Las líneas vacías y las que empiezan con # se ignoran.
+# El script enviará cada prompt en orden, esperando que Copilot
+# termine de responder antes de enviar el siguiente.
+# ============================================
+
+# Ejemplo: Pipeline completo de QA
+Revisa todos los errores de TypeScript en el proyecto y corrígelos uno por uno. Muestra un resumen al final.
+
+Ejecuta el build (npm run build) y corrige cualquier error que aparezca. Repite hasta que compile limpio.
+
+Analiza lo que acabas de hacer, identifica qué falta o qué errores hay, y continúa con la siguiente tarea más importante. Si ya todo está completo, responde exactamente: DONE

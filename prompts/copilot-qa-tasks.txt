@@ -1,0 +1,25 @@
+# ============================================
+# COPILOT AUTO-LOOP v3 - QA Mega Checklist
+# ============================================
+# Este archivo define las tareas para generar y validar
+# el checklist de QA completo de ServiTap.
+#
+# Uso:
+#   .\copilot-autoloop.ps1 -TaskFile "prompts\copilot-qa-tasks.txt" -MaxLoops 20
+#   .\copilot-autoloop.ps1 -PromptFile "prompts\copilot-qa-mega-prompt.md" -AutoContinue -MaxLoops 15
+# ============================================
+
+# TAREA 1: Generar el checklist completo
+PROMPTFILE:prompts/copilot-qa-mega-prompt.md
+
+# TAREA 2: Verificar completitud
+Revisa el archivo QA_MEGA_CHECKLIST.md que acabas de generar. Cuenta los test cases por suite y verifica: (1) Cada suite tiene tests NEG, POS, EST e INTRO. (2) Hay al menos 350 test cases. (3) Cada test tiene ID unico con formato correcto. (4) Cada INFORME_FASE tiene el campo Decision. Si falta algo, complementalo directamente en el archivo. Muestra un resumen: SUITE | Tests NEG | Tests POS | Tests EST | Tests INTRO | Total.
+
+# TAREA 3: Validar coherencia de estados
+Revisa QA_MEGA_CHECKLIST.md y verifica que todos los estados de la state machine estan cubiertos: (1) Servicio: pending, waiting, assigned, on_the_way, in_progress, pending_confirmation, completed, cancelled, disputed, refunded. (2) Cotizacion: pending, accepted, rejected, expired, withdrawn. (3) Pago: pending, pending_verification, paid, rejected, completed. (4) Disputa: open, investigating, resolved. Si algun estado NO tiene test, agregalo.
+
+# TAREA 4: Validar reglas de negocio
+Revisa QA_MEGA_CHECKLIST.md y verifica que TODAS las reglas de negocio tienen tests: (1) Comision 12%. (2) Piso 70% negociacion. (3) Expiracion 24h cotizaciones. (4) Auto-release 4h/2h. (5) Auto-confirm 48h. (6) Bloqueo 24h tecnico. (7) Ventana 15 dias disputa. (8) Retiro minimo 10K. (9) Bono 5% cada 5 servicios. (10) Cuota Free=5/mes. Si falta alguna, agrega los tests.
+
+# TAREA 5: Resumen final
+Lee QA_MEGA_CHECKLIST.md completo y genera un resumen ejecutivo al inicio del archivo con: Total general de tests, desglose por suite, dependencias entre suites, tiempo estimado de ejecucion, y riesgos identificados. El archivo queda listo para ejecutar.

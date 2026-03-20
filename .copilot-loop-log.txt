@@ -1,0 +1,24 @@
+[02:29:35] Bootstrap desde archivo: prompts\bootstrap-e2e-full.md
+[02:29:41] ...esperando (420 seg)
+[02:29:42] Enviando: # BOOTSTRAP — SUITE E2E COMPLETO (Lifecycle + Referidos + Bonos + Retiros + Reem...
+[02:29:43] Prompt enviado OK
+[02:29:43] Esperando que Copilot escriba su siguiente prompt...
+[02:29:57] ...esperando (660 seg)
+[02:30:13] ...esperando (30 seg)
+[02:30:27] ...esperando (690 seg)
+[02:30:43] ...esperando (60 seg)
+[02:30:57] ...esperando (720 seg)
+[02:31:13] ...esperando (90 seg)
+[02:31:27] ...esperando (750 seg)
+[02:31:44] ...esperando (120 seg)
+[02:31:57] ...esperando (780 seg)
+[02:32:14] ...esperando (150 seg)
+[02:32:27] ...esperando (810 seg)
+[02:32:44] ...esperando (180 seg)
+[02:32:57] ...esperando (840 seg)
+[02:33:14] ...esperando (210 seg)
+[02:33:28] ...esperando (870 seg)
+[02:33:58] ...esperando (900 seg)
+[02:33:58] TIMEOUT (900 seg)
+[02:33:58] TIMEOUT - Copilot no respondio en 900 seg
+[02:33:58] Reintentando con prompt de recovery...
